@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\DarioMeier\\TodoList\\TodoList.csproj": {}
+    "C:\\Users\\DarioMeier\\Documents\\BlazorTutorial_TodoList\\TodoList\\TodoList.csproj": {}
   },
   "projects": {
-    "C:\\Users\\DarioMeier\\TodoList\\TodoList.csproj": {
+    "C:\\Users\\DarioMeier\\Documents\\BlazorTutorial_TodoList\\TodoList\\TodoList.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\DarioMeier\\TodoList\\TodoList.csproj",
+        "projectUniqueName": "C:\\Users\\DarioMeier\\Documents\\BlazorTutorial_TodoList\\TodoList\\TodoList.csproj",
         "projectName": "TodoList",
-        "projectPath": "C:\\Users\\DarioMeier\\TodoList\\TodoList.csproj",
+        "projectPath": "C:\\Users\\DarioMeier\\Documents\\BlazorTutorial_TodoList\\TodoList\\TodoList.csproj",
         "packagesPath": "C:\\Users\\DarioMeier\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\DarioMeier\\TodoList\\obj\\",
+        "outputPath": "C:\\Users\\DarioMeier\\Documents\\BlazorTutorial_TodoList\\TodoList\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\DarioMeier\\AppData\\Roaming\\NuGet\\NuGet.Config"
